@@ -11,3 +11,10 @@
   [headers.values]
     X-Robots-Tag = "noindex"
     Referrer-Policy = "no-referrer"
+
+# Rezervace 1na1 se přesunula do Mrástěnky
+[[redirects]]
+from = "/*"
+to = "https://mrastenka.mrackova.cz/schuzky"
+status = 301
+force = true
