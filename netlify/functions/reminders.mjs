@@ -17,4 +17,4 @@ export default async () => {
   console.log(`Připomínky odeslány: ${due.length}`);
 };
 
-export const config = { schedule: '@hourly' };
+// Připomínky vypnuté: rezervace 1na1 běží od 12/2026 v Mrástěnce.
